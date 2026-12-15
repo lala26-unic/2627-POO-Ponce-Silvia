@@ -1,3 +1,9 @@
+# Asignatura: Programación Orientada a Objetos (POO)
+# Semana: 2
+# Tema: Clases y objetos en Python – Préstamo de libros
+# Estudiante: Silvia Ponce
+
+
 class Libro:
     # Cada libro comienza disponible para préstamo.
     def __init__(self, titulo, autor, paginas):
@@ -7,13 +13,13 @@ class Libro:
         self.disponible = True
 
     def mostrar_informacion(self):
-        print("Título:", self.titulo)
-        print("Autor:", self.autor)
-        print("Páginas:", self.paginas)
+        print("Título:  ", self.titulo)
+        print("Autor:   ", self.autor)
+        print("Páginas: ", self.paginas)
         if self.disponible:
-            print("Estado: Disponible")
+            print("Estado:   Disponible")
         else:
-            print("Estado: Prestado")
+            print("Estado:   Prestado")
         print()
 
     def prestar(self):
@@ -29,7 +35,10 @@ class Libro:
 el_principito = Libro("El principito", "Antoine de Saint-Exupéry", 96)
 matilda = Libro("Matilda", "Roald Dahl", 240)
 
-print("ANTES DEL PRÉSTAMO")
+print("=" * 40)
+print("BIBLIOTECA | ANTES DEL PRÉSTAMO")
+print("=" * 40)
+print()
 el_principito.mostrar_informacion()
 matilda.mostrar_informacion()
 
@@ -37,6 +46,9 @@ matilda.mostrar_informacion()
 el_principito.prestar()
 
 print()
-print("DESPUÉS DEL PRÉSTAMO")
+print("=" * 40)
+print("BIBLIOTECA | DESPUÉS DEL PRÉSTAMO")
+print("=" * 40)
+print()
 el_principito.mostrar_informacion()
 matilda.mostrar_informacion()
